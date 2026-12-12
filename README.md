@@ -14,11 +14,11 @@ x install crystal
 
 ## Code insight
 
-Total: **415,371** lines of code across **2506** files in the top 5 languages.
+Total: **415,478** lines of code across **2506** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Crystal | 399,062 | 57,493 | 71,151 | 2454 |
+| Crystal | 399,169 | 57,500 | 71,175 | 2454 |
 | JavaScript | 10,211 | 1,110 | 1,359 | 14 |
 | Css | 1,372 | 46 | 249 | 7 |
 | PowerShell | 628 | 65 | 83 | 12 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,541 · **Forks**: 1,762 · **Open issues**: 8,281 · **Contributors**: 561
+- **Stars**: 20,541 · **Forks**: 1,763 · **Open issues**: 8,282 · **Contributors**: 561
 
 ## Totals (cumulative)
 
-- **Releases**: 149 · **Merged PRs**: 7866 · **Open PRs**: 405 · **Closed issues**: 6557 · **Open issues**: 1724 · **Commits**: 17409
+- **Releases**: 149 · **Merged PRs**: 7870 · **Open PRs**: 404 · **Closed issues**: 6559 · **Open issues**: 1723 · **Commits**: 17413
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 121 | 47 | 30 | 23 | 188 |
-| last60d | 2026-10-12 | 4 | 286 | 94 | 63 | 36 | 351 |
-| 90d | 2026-09-12 | 5 | 389 | 135 | 87 | 74 | 444 |
-| last180d | 2026-06-14 | 7 | 601 | 160 | 136 | 105 | 687 |
-| 360d | 2025-12-16 | 13 | 949 | 194 | 221 | 147 | 1098 |
-| last720d | 2024-12-21 | 25 | 1732 | 219 | 401 | 291 | 1770 |
+| 30d | 2026-11-12 | 1 | 124 | 45 | 28 | 23 | 192 |
+| last60d | 2026-10-13 | 3 | 285 | 93 | 60 | 36 | 355 |
+| 90d | 2026-09-13 | 5 | 392 | 133 | 87 | 75 | 448 |
+| last180d | 2026-06-15 | 7 | 604 | 158 | 136 | 106 | 691 |
+| 360d | 2025-12-17 | 13 | 949 | 193 | 221 | 147 | 1102 |
+| last720d | 2024-12-22 | 25 | 1735 | 218 | 399 | 291 | 1773 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for crystal lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:55:35Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:45:14Z._
