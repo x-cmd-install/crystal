@@ -14,11 +14,11 @@ x install crystal
 
 ## Code insight
 
-Total: **415,478** lines of code across **2506** files in the top 5 languages.
+Total: **415,768** lines of code across **2507** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Crystal | 399,169 | 57,500 | 71,175 | 2454 |
+| Crystal | 399,459 | 57,501 | 71,219 | 2455 |
 | JavaScript | 10,211 | 1,110 | 1,359 | 14 |
 | Css | 1,372 | 46 | 249 | 7 |
 | PowerShell | 628 | 65 | 83 | 12 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.22.3` (2026-11-13)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 20,543 · **Forks**: 1,764 · **Open issues**: 8,285 · **Contributors**: 561
+- **Stars**: 20,542 · **Forks**: 1,762 · **Open issues**: 8,285 · **Contributors**: 561
 
 ## Totals (cumulative)
 
-- **Releases**: 149 · **Merged PRs**: 7870 · **Open PRs**: 409 · **Closed issues**: 6559 · **Open issues**: 1726 · **Commits**: 17413
+- **Releases**: 149 · **Merged PRs**: 7875 · **Open PRs**: 408 · **Closed issues**: 6563 · **Open issues**: 1722 · **Commits**: 17418
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 111 | 46 | 18 | 23 | 136 |
-| last60d | 2026-10-14 | 3 | 283 | 98 | 56 | 38 | 333 |
-| 90d | 2026-09-14 | 5 | 389 | 138 | 86 | 76 | 429 |
-| last180d | 2026-06-16 | 7 | 603 | 163 | 136 | 109 | 683 |
-| 360d | 2025-12-18 | 13 | 948 | 198 | 221 | 150 | 1084 |
-| last720d | 2024-12-23 | 25 | 1735 | 223 | 399 | 294 | 1773 |
+| 30d | 2026-11-14 | 0 | 108 | 47 | 19 | 21 | 142 |
+| last60d | 2026-10-15 | 3 | 284 | 96 | 55 | 36 | 339 |
+| 90d | 2026-09-15 | 5 | 385 | 134 | 88 | 74 | 435 |
+| last180d | 2026-06-17 | 7 | 606 | 162 | 137 | 107 | 689 |
+| 360d | 2025-12-19 | 13 | 946 | 197 | 223 | 148 | 1090 |
+| last720d | 2024-12-24 | 25 | 1740 | 222 | 401 | 292 | 1774 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for crystal lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:23:21Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:11:11Z._
