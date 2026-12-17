@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,543 · **Forks**: 1,763 · **Open issues**: 8,285 · **Contributors**: 561
+- **Stars**: 20,543 · **Forks**: 1,764 · **Open issues**: 8,285 · **Contributors**: 561
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 100 | 45 | 18 | 18 | 150 |
-| last60d | 2026-10-17 | 3 | 286 | 96 | 55 | 35 | 347 |
-| 90d | 2026-09-17 | 5 | 385 | 135 | 89 | 72 | 443 |
-| last180d | 2026-06-19 | 7 | 609 | 163 | 139 | 104 | 697 |
-| 360d | 2025-12-21 | 13 | 953 | 198 | 225 | 145 | 1098 |
-| last720d | 2024-12-26 | 25 | 1746 | 224 | 403 | 288 | 1777 |
+| 30d | 2026-11-17 | 0 | 92 | 45 | 17 | 18 | 150 |
+| last60d | 2026-10-18 | 3 | 286 | 95 | 54 | 35 | 347 |
+| 90d | 2026-09-18 | 5 | 382 | 135 | 89 | 72 | 443 |
+| last180d | 2026-06-20 | 7 | 607 | 163 | 138 | 104 | 697 |
+| 360d | 2025-12-22 | 13 | 950 | 198 | 225 | 144 | 1098 |
+| last720d | 2024-12-27 | 25 | 1746 | 224 | 403 | 288 | 1776 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for crystal lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:17:48Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:42:25Z._
